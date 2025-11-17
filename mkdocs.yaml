@@ -1,0 +1,11 @@
+site_name: app-openshift
+site_description: 
+repo_url: https://github.com/jonathanlamy-dvt/app-openshift
+edit_uri: edit/main/docs
+
+plugins:
+  - techdocs-core
+
+# Note for content editors, edit only the section below
+nav:
+  - app-openshift Documentation: index.md

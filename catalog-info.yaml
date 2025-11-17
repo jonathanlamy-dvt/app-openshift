@@ -1,0 +1,32 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: app-openshift
+  title: app-openshift
+  annotations:
+    janus-idp.io/tekton: app-openshift
+    tektonci/build-namespace: demo
+    tekton.dev/cicd : "true"
+    quay.io/repository-slug: pminkows/app-openshift
+    github.com/project-slug: jonathanlamy-dvt/app-openshift
+    sonarqube.org/project-key: jonathanlamy-dvt_app-openshift
+    backstage.io/kubernetes-id: app-openshift
+    backstage.io/techdocs-ref: dir:.
+    argocd/app-name: app-openshift
+    prometheus.io/rule: container_memory_usage_bytes{pod=~"app-openshift-.*"}|pod,rate(container_cpu_usage_seconds_total{pod=~"app-openshift-.*"}[5m])|pod
+  links:
+    - url: https://devspaces.apps.lab.innovative-tech.be#https://github.com/jonathanlamy-dvt/app-openshift
+      title: 🚀 Develop App
+      icon: launch
+  tags:
+    - spring-boot
+    - java
+    - maven
+    - tekton
+    - argocd
+    - renovate
+    - sonarqube
+spec:
+  type: service
+  owner: piomin
+  lifecycle: experimental
